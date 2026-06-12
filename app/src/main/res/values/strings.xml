@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">드로잉 메이트</string>
+    <string name="widget_name">드로잉메이트 감정 위젯</string>
+    <string name="widget_description">홈 화면에서 상대방에게 즉각적으로 감정을 표현해 보세요!</string>
+</resources>
